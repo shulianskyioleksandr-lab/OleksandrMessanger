@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --color-m3-primary: #6750A4;
+  --color-m3-on-primary: #FFFFFF;
+  --color-m3-secondary: #625B71;
+  --color-m3-tertiary: #7D5260;
+  --color-m3-surface: #FEF7FF;
+  --color-m3-on-surface: #1D1B20;
+  --color-m3-surface-variant: #E7E0EC;
+  --color-m3-outline: #79747E;
+  
+  --color-m3-expressive-accent: #FFD8E4;
+  --color-m3-expressive-vibrant: #7A005B;
+  
+  --font-sans: "Outfit", "Inter", sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --radius-m3-small: 8px;
+  --radius-m3-medium: 12px;
+  --radius-m3-large: 16px;
+  --radius-m3-extra-large: 28px;
+  --radius-m3-full: 9999px;
+  
+  --shadow-m3-level1: 0 1px 3px 1px rgba(0,0,0,0.15), 0 1px 2px 0 rgba(0,0,0,0.3);
+  --shadow-m3-level2: 0 2px 6px 2px rgba(0,0,0,0.15), 0 1px 2px 0 rgba(0,0,0,0.3);
+}
+
+.m3-card {
+  background-color: var(--color-m3-surface);
+  border-radius: var(--radius-m3-extra-large);
+  padding: 24px;
+  box-shadow: var(--shadow-m3-level1);
+  border: 1px solid var(--color-m3-surface-variant);
+}
+
+.m3-btn-filled {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  padding: 12px 24px;
+  border-radius: var(--radius-m3-full);
+  background-color: var(--color-m3-primary);
+  color: var(--color-m3-on-primary);
+  box-shadow: var(--shadow-m3-level1);
+  transition: all 0.2s ease;
+}
+
+.m3-btn-filled:hover {
+  box-shadow: var(--shadow-m3-level2);
+}
+
+.m3-btn-filled:active {
+  transform: scale(0.95);
+}
+
+.m3-input {
+  font-family: var(--font-sans);
+  background-color: var(--color-m3-surface-variant);
+  border: none;
+  border-bottom: 2px solid var(--color-m3-outline);
+  color: var(--color-m3-on-surface);
+  padding: 16px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.m3-input:focus {
+  outline: none;
+  border-bottom-color: var(--color-m3-primary);
+}
+
+.m3-expressive-panel {
+  background: linear-gradient(135deg, #ffd8e4 0%, #eaddff 100%);
+  border-radius: 40px;
+  padding: 32px;
+  box-shadow: var(--shadow-m3-level2);
+}
+
+body {
+  background-color: #fef7ff;
+  color: #1d1b20;
+  font-family: var(--font-sans);
+  margin: 0;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(103, 80, 164, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(255, 216, 228, 0.1) 0%, transparent 40%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgba(231, 224, 236, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(121, 116, 126, 0.3);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(121, 116, 126, 0.5);
+}
