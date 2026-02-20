@@ -20,15 +20,11 @@ services:
           name: oleksandrmesenger-backend
           property: host
       - key: FRONTEND_URL
-        fromService:
-          type: static
-          name: oleksandrmesenger-frontend
-          property: host
+        value: "*"
 
   # Frontend
   - type: static
     name: oleksandrmesenger-frontend
-    runtime: static
     buildCommand: cd frontend && npm install && npm run build
     publishPath: frontend/dist
     headers:
