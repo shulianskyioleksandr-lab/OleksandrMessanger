@@ -23,10 +23,11 @@ services:
         value: "*"
 
   # Frontend
-  - type: static
+  - type: web
     name: oleksandrmesenger-frontend
+    runtime: static
     buildCommand: cd frontend && npm install && npm run build
-    publishPath: frontend/dist
+    staticPublishPath: frontend/dist
     headers:
       - key: Cache-Control
         value: no-cache
